@@ -1,0 +1,17 @@
+maysupply: 0 5
+maysupply: 1 5
+maysupply: 2 5
+buying 3,8,0
+bought 3,8,0
+maysupplying: 1 5
+buying 8,3,9
+buying 0,5,2
+supplied: 1 5
+store: 7/10 7/10 10/10
+maysupply: 1 5
+bought 0,5,2
+maysupplying: 1 5
+buying 3,7,9
+supplied: 1 5
+store: 7/10 7/10 8/10
+maysupply: 1 5
